@@ -1,0 +1,27 @@
+{
+  "name": "@pints-ui/source",
+  "version": "0.0.0",
+  "license": "MIT",
+  "scripts": {},
+  "private": true,
+  "dependencies": {
+    "empty": "0.10.1"
+  },
+  "devDependencies": {
+    "@nx/jest": "21.4.1",
+    "@nx/js": "21.4.1",
+    "@nx/workspace": "21.4.1",
+    "@nxext/stencil": "^21.0.0",
+    "@stencil/core": "^4.22.0",
+    "@stencil/sass": "3.0.7",
+    "@swc-node/register": "~1.9.1",
+    "@swc/core": "~1.5.7",
+    "@swc/helpers": "~0.5.11",
+    "jest": "^30.0.2",
+    "nx": "21.4.1",
+    "prettier": "^2.6.2",
+    "puppeteer": "^21.4.1",
+    "tslib": "^2.3.0",
+    "typescript": "~5.8.2"
+  }
+}
