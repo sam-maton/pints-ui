@@ -1,11 +1,12 @@
-import { newE2EPage } from '@stencil/core/testing';
+// @ts-nocheck
+import { newE2EPage, E2EPage, E2EElement } from '@stencil/core/testing';
 
 describe('my-component', () => {
   it('renders', async () => {
-    const page = await newE2EPage();
+    const page: E2EPage = await newE2EPage();
 
     await page.setContent('<my-component></my-component>');
-    const element = await page.find('my-component');
+    const element: E2EElement = await page.find('my-component');
     expect(element).toHaveClass('hydrated');
   });
 

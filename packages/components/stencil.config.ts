@@ -6,6 +6,7 @@ export const config: Config = {
   namespace: 'components',
   taskQueue: 'async',
   sourceMap: true,
+  globalStyle: 'src/global/global.css',
 
   extras: {
     experimentalImportInjection: true,

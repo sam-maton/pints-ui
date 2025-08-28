@@ -1,3 +1,22 @@
 :host {
   display: block;
 }
+
+div {
+  background-color: var(--color-primary-100);
+  color: var(--color-primary-800);
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-medium);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-base);
+  border: 1px solid var(--color-primary-200);
+
+  &:hover {
+    background-color: var(--color-primary-200);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-1px);
+  }
+}

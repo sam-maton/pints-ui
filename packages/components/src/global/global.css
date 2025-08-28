@@ -1,0 +1,17 @@
+/* Import design tokens */
+@import '../../../tokens/src/tokens.css';
+
+/* Global styles that use the tokens */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-normal);
+  color: var(--color-neutral-900);
+  background-color: var(--color-neutral-50);
+  margin: 0;
+  padding: 0;
+}

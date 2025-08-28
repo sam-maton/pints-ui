@@ -17,7 +17,8 @@
     "paths": {
       "@pints-ui/components": ["dist/libs/components"],
       "@pints-ui/components/*": ["dist/libs/components/dist/components/*"],
-      "@pints-ui/components/loader": ["dist/libs/components/loader"]
+      "@pints-ui/components/loader": ["dist/libs/components/loader"],
+      "@pints-ui/tokens": ["packages/tokens/src/index.ts"]
     }
   },
   "exclude": ["node_modules", "tmp"]

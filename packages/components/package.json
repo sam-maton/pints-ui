@@ -12,5 +12,8 @@
   "files": [
     "dist/",
     "loader/"
-  ]
+  ],
+  "dependencies": {
+    "@pints-ui/tokens": "*"
+  }
 }

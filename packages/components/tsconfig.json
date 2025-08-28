@@ -12,8 +12,10 @@
     "noUnusedLocals": true,
     "noUnusedParameters": true,
     "jsx": "react",
-    "jsxFactory": "h"
+    "jsxFactory": "h",
+    "types": ["jest", "@stencil/core", "node"]
   },
+  "types": ["jest"],
   "references": [
     {
       "path": "./tsconfig.lib.json"
